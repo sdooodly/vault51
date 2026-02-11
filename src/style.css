@@ -1,0 +1,10 @@
+html,body{height:100%;margin:0;font-family:Inter, system-ui, sans-serif;background:#111;color:#eee}
+.editor-card{width:640px;height:360px;background:linear-gradient(180deg,#ffffffee,#f4f4f4ee);border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,0.6);overflow:hidden;transform-style:preserve-3d}
+.toolbar{display:flex;gap:8px;padding:8px;background:rgba(0,0,0,0.05);align-items:center}
+.toolbar button{background:transparent;border:1px solid rgba(0,0,0,0.08);padding:6px 8px;border-radius:4px;cursor:pointer}
+.toolbar input[type=color]{width:36px;height:28px;padding:0;border:0;background:transparent}
+.editor{padding:16px;height:calc(100% - 48px);overflow:auto;color:#111;background:transparent}
+.editor:focus{outline:2px solid #4ea1ff}
+
+/* Make the renderer sit behind other page elements if needed */
+canvas, .threejs-scene {position:fixed;left:0;top:0}
